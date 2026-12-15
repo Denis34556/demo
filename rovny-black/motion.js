@@ -22,17 +22,17 @@ document.addEventListener('pointerdown',e=>{if(!bar.contains(e.target))closeMenu
 function scrollBar(){bar.classList.toggle('scrolled',scrollY>35)}
 window.addEventListener('scroll',scrollBar,{passive:true});
 scrollBar();
-const serviceData=JSON.parse(document.querySelector('#service-data').textContent);
 const cards=document.querySelectorAll('.service');
 for(const card of cards){
  card.onclick=()=>{
-  if(matchMedia('(max-width:760px)').matches)card.scrollIntoView({block:'nearest',inline:'start'});
-  if(card.ariaPressed==='true')return;
-  for(const item of cards)item.setAttribute('aria-pressed',String(item===card));
-  const [name,description]=serviceData[card.dataset.id];
-  document.querySelector('#service-title').textContent=name;
-  document.querySelector('#description').textContent=description;
-  show(document.querySelector('.service-info>div'));
+  if(card.getAttribute('aria-pressed')==='true')return;
+  for(const item of cards){
+   const active=item===card;
+   item.setAttribute('aria-pressed',String(active));
+   const panel=document.getElementById(item.getAttribute('aria-controls'));
+   panel.hidden=!active;
+   if(active)show(panel);
+  }
  };
 }
 const sample=document.querySelector('.sample');

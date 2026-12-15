@@ -2,7 +2,7 @@
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Ровный борт · Sport — кузовной ремонт</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sport.css"><link rel="stylesheet" href="theme.css?v=3">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sport.css"><link rel="stylesheet" href="theme.css?v=4">
 </head><body><main>
 <header class="bar">
 <a class="word" href="#top">РОВНЫЙ БОРТ</a><small>ДЕМО</small>
@@ -24,18 +24,67 @@
 </div>
 
 <section id="services" class="block">
-<div class="intro"><h2>Что нужно <em>исправить?</em></h2><p>Выберите услугу, чтобы посмотреть этапы работы. Цены и сроки приведены для примера.</p></div>
-<div class="gallery">
-<button class="service" data-id="0" aria-pressed="true">
-  <span class="photo"></span><span class="arrow">↗</span>
-  <strong>Покраска</strong><span>от 9 000 ₽ · 2–3 дня</span></button><button class="service" data-id="1" aria-pressed="false">
-  <span class="photo"></span><span class="arrow">↗</span>
-  <strong>Вмятины</strong><span>от 3 000 ₽ · от 2 часов</span></button><button class="service" data-id="5" aria-pressed="false">
-  <span class="photo"></span><span class="arrow">↗</span>
-  <strong>После ДТП</strong><span>по осмотру</span></button>
-</div>
-<div class="service-info" aria-live="polite"><div><h3 id="service-title">Покраска детали с подбором цвета</h3><p id="description">Подбираем оттенок по образцу, готовим поверхность, наносим базу и лак. После сушки проверяем переход цвета при разном освещении.</p></div><a href="#request" class="inline">Узнать стоимость <span>↗</span></a></div>
-<div class="more"><details><summary><span>Ремонт и пайка бампера</span><b>от 8 000 ₽</b></summary><p>Снимаем бампер, проверяем крепления и тип пластика. Восстанавливаем форму, соединяем края трещины и готовим место ремонта к покраске. Срок — 1–2 дня.</p></details><details><summary><span>Полировка кузова</span><b>от 10 000 ₽</b></summary><p>Осматриваем лак под лампой и измеряем его толщину. Подбираем пасту на тестовом участке и убираем мелкие следы моек. Срок — 1 день.</p></details><details><summary><span>Удаление ржавчины, ремонт порогов и арок</span><b>от 11 000 ₽</b></summary><p>Проверяем границы коррозии с обеих сторон. После удаления ржавчины восстанавливаем металл, наносим грунт и защитное покрытие. Срок — от 3 дней.</p></details></div>
+<div class="intro"><h2>Услуги <em>и цены</em></h2><p>Услуги, цены и сроки приведены для примера.</p></div>
+<div class="gallery" role="group" aria-label="Категории услуг">
+  <button type="button" class="service" id="category-0" aria-controls="jobs-0" aria-pressed="true">
+    <span class="photo"></span><span class="arrow" aria-hidden="true">↓</span>
+    <strong>Покраска</strong>
+  </button>
+  <button type="button" class="service" id="category-1" aria-controls="jobs-1" aria-pressed="false">
+    <span class="photo"></span><span class="arrow" aria-hidden="true">↓</span>
+    <strong>Вмятины</strong>
+  </button>
+  <button type="button" class="service" id="category-2" aria-controls="jobs-2" aria-pressed="false">
+    <span class="photo"></span><span class="arrow" aria-hidden="true">↓</span>
+    <strong>Ремонт кузова</strong>
+  </button></div>
+<div class="catalog" aria-live="polite">
+  <div id="jobs-0" role="region" aria-labelledby="category-0" >
+    
+      <details>
+        <summary><span>Локальная покраска</span><small>1 день</small><b>от 5 000 ₽</b></summary>
+        <p>Подбираем оттенок и окрашиваем только повреждённый участок. Подходит для небольших сколов и царапин.</p>
+      </details>
+      <details>
+        <summary><span>Покраска детали целиком</span><small>2–3 дня</small><b>от 9 000 ₽</b></summary>
+        <p>Готовим поверхность, наносим базу и лак. После сушки проверяем цвет при разном освещении.</p>
+      </details>
+      <details>
+        <summary><span>Полировка кузова</span><small>1 день</small><b>от 10 000 ₽</b></summary>
+        <p>Измеряем толщину лака, подбираем пасту на тестовом участке и убираем мелкие следы моек.</p>
+      </details>
+  </div>
+  <div id="jobs-1" role="region" aria-labelledby="category-1" hidden>
+    
+      <details>
+        <summary><span>Удаление вмятины без покраски</span><small>от 2 часов</small><b>от 3 000 ₽</b></summary>
+        <p>Проверяем лак под лампой. Если покрытие цело, выравниваем металл изнутри или с помощью клеевой вытяжки.</p>
+      </details>
+      <details>
+        <summary><span>Правка залома на ребре</span><small>от 4 часов</small><b>от 6 000 ₽</b></summary>
+        <p>Восстанавливаем линию ребра и проверяем отражение под разными углами. Возможность сохранить краску определяем при осмотре.</p>
+      </details>
+      <details>
+        <summary><span>Устранение следов града</span><small>Индивидуально</small><b>По осмотру</b></summary>
+        <p>Отмечаем вмятины на каждой панели под направленным светом. Срок и стоимость зависят от количества и глубины повреждений.</p>
+      </details>
+  </div>
+  <div id="jobs-2" role="region" aria-labelledby="category-2" hidden>
+    
+      <details>
+        <summary><span>Ремонт и пайка бампера</span><small>1–2 дня</small><b>от 8 000 ₽</b></summary>
+        <p>Проверяем крепления и тип пластика, восстанавливаем форму и соединяем края трещины.</p>
+      </details>
+      <details>
+        <summary><span>Ремонт порогов и арок</span><small>от 3 дней</small><b>от 11 000 ₽</b></summary>
+        <p>Проверяем границы коррозии с обеих сторон. После удаления ржавчины восстанавливаем металл, наносим грунт и защитное покрытие.</p>
+      </details>
+      <details>
+        <summary><span>Восстановление после ДТП</span><small>Индивидуально</small><b>По осмотру</b></summary>
+        <p>Проверяем зазоры, геометрию кузова и крепления. Составляем список деталей под ремонт и замену, согласуем смету.</p>
+      </details>
+  </div></div>
+<div class="catalog-end"><span>Точную стоимость мастер уточнит по фото или при осмотре.</span><a href="#request" class="inline">Оценить по фото <span>↗</span></a></div>
 </section>
 <section id="repair" class="block">
 <div class="case">
@@ -54,7 +103,7 @@
 <article><div class="frame"><img src="before.webp" loading="lazy" alt="Изгиб светового отражения на вмятине"></div><h3>Отражение</h3><p>Сместитесь в сторону, пока в лаке не отразится прямая линия. Изгиб покажет глубину вмятины.</p></article>
 </div></section>
 
-<script type="application/json" id="service-data">[["Покраска детали с подбором цвета","Подбираем оттенок по образцу, готовим поверхность, наносим базу и лак. После сушки проверяем переход цвета при разном освещении."],["Ремонт вмятин без покраски","Проверяем лак под направленным светом. Если покрытие цело, постепенно выравниваем металл, сохраняя заводскую краску."],["Ремонт и пайка бампера","Снимаем бампер, проверяем крепления и тип пластика. Восстанавливаем форму, соединяем края трещины и готовим место ремонта к покраске."],["Полировка кузова","Осматриваем лак под лампой и измеряем его толщину. Подбираем пасту на тестовом участке и убираем мелкие следы моек."],["Удаление ржавчины, ремонт порогов и арок","Проверяем границы коррозии с обеих сторон. После удаления ржавчины восстанавливаем металл, наносим грунт и защитное покрытие."],["Восстановление после ДТП","Проверяем зазоры, геометрию кузова и крепления. Составляем список деталей под ремонт и замену, согласуем смету и порядок работ."]]</script>
+
 <section class="request" id="request"><div class="request-text">
 <h2>Оценка по фото</h2>
 <p>Приложите общий вид автомобиля и крупный план повреждения.</p>
@@ -110,7 +159,7 @@
 <footer><a class="word" href="#top">РОВНЫЙ БОРТ</a><span>Демо мастерской · Иллюстрации созданы с помощью ИИ</span><a href="#top">Наверх ↑</a></footer>
 </main><script>window.SITE={"demo":true,"endpoint":"","prices":{"bumper":{"scratch":7000,"dent":9000,"crack":8000},"hood":{"scratch":12000,"dent":10000,"rust":14000},"fender":{"scratch":9000,"dent":8000,"rust":11000},"door":{"scratch":10000,"dent":9000,"rust":12000},"sill":{"scratch":9000,"dent":12000,"rust":15000},"roof":{"scratch":14000,"dent":15000,"rust":16000},"trunk":{"scratch":11000,"dent":10000,"rust":13000},"glass":{"chip":1500,"replace":6000}},"name":"Ровный борт","phone":"+7 (000) 000-00-00","parts":{"bumper-f":["bumper","Передний бампер"],"hood":["hood","Капот"],"glass-f":["glass","Лобовое стекло"],"roof":["roof","Крыша"],"glass-r":["glass","Заднее стекло"],"trunk":["trunk","Крышка багажника"],"bumper-r":["bumper","Задний бампер"],"fender-f-l":["fender","Переднее крыло, слева"],"door-f-l":["door","Передняя дверь, слева"],"door-r-l":["door","Задняя дверь, слева"],"fender-r-l":["fender","Заднее крыло, слева"],"sill-l":["sill","Порог, слева"],"fender-f-r":["fender","Переднее крыло, справа"],"door-f-r":["door","Передняя дверь, справа"],"door-r-r":["door","Задняя дверь, справа"],"fender-r-r":["fender","Заднее крыло, справа"],"sill-r":["sill","Порог, справа"]}}</script>
 <script src="app.js"></script>
-<script defer src="motion.js"></script><script>
+<script defer src="motion.js?v=4"></script><script>
 const range=document.querySelector('.reveal input');
 range.oninput=()=>range.parentElement.style.setProperty('--pos',range.value+'%');
 </script>
