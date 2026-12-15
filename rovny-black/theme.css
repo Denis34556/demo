@@ -53,7 +53,7 @@ h2 em{font-style:normal;color:var(--accent)}
 .gallery,.tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,32px)}
 .service{position:relative;display:flex;isolation:isolate;overflow:hidden;flex-direction:column;justify-content:end;align-items:start;aspect-ratio:1/1.14;border:0;border-radius:26px;padding:clamp(20px,2.1vw,38px);text-align:left;color:#fff;cursor:pointer;background:#202124;font:inherit;transition:transform .4s var(--ease)}
 .photo,.service:after{position:absolute;inset:0;z-index:-1}
-.photo{background:url(workshop.png) 0 center/303% auto no-repeat;transition:transform .75s var(--ease),filter .5s;filter:brightness(.86)}
+.photo{background:url(workshop.webp) 0 center/303% auto no-repeat;transition:transform .75s var(--ease),filter .5s;filter:brightness(.86)}
 .service:nth-child(2) .photo{background-position:50% center}
 .service:nth-child(3) .photo{background-position:100% center}
 .service:after{content:'';border-radius:inherit;background:linear-gradient(transparent 35%,#000e);box-shadow:inset 0 0 0 1px #ffffff25;transition:box-shadow .3s}
@@ -151,3 +151,4 @@ footer span{font-size:14px}
  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#555 transparent;padding-bottom:10px}
  .service{flex:0 0 85%;aspect-ratio:1/1.05;scroll-snap-align:start}
 }
+
