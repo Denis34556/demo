@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Ровный борт — кузовной ремонт</title>
+<link rel="preload" href="Oswald.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sport.css">
+</head><body>
+<main>
+<div class="hero" id="top">
+<div class="reveal" style="--pos:68%">
+<img src="after.png" alt="Крыло после ремонта"><img class="before" src="before.png" alt="Вмятина на заднем крыле">
+<div class="divider"><b>◀ ▶</b></div>
+<input type="range" min="0" max="100" value="68" aria-label="Сравнить до и после ремонта">
+<div class="legend"><span>До</span><span>После</span></div>
+</div>
+<header><a class="word" href="#top">РОВНЫЙ БОРТ</a><nav><a href="#services">Услуги</a><a href="#estimate">Оценка 3D</a><a href="#request">Заявка</a></nav><small>ДЕМО</small></header>
+<div class="headline"><h1>КУЗОВНОЙ<br>РЕМОНТ</h1>
+<a class="primary" href="#estimate">Оценить по фото <span>↗</span></a></div>
+<a class="down" href="#estimate">↓ &nbsp; Выбрать детали</a>
+</div>
+<section id="estimate">
+<h2>Где повреждение?</h2>
+<p class="instructions">Поверните машину и нажмите на нужную деталь</p>
+<div id="stage"><canvas aria-label="Вращаемая модель автомобиля"></canvas></div>
+<div class="controls"><button id="prev" aria-label="Повернуть влево">↶</button><span data-hint aria-live="polite">Вид в 3D</span><button id="next" aria-label="Повернуть вправо">↷</button></div>
+<details><summary>Все детали кузова</summary><div id="parts"></div></details>
+<div class="quote"><p data-empty>Можно сразу перейти к фотографиям</p><ul class="picked" data-picked></ul>
+<p class="total" data-total hidden>Ориентир <b data-sum></b></p>
+<p data-total-note hidden>Цены для примера. Точная стоимость зависит от осмотра.</p>
+<a class="primary" href="#request">Добавить фото <span>↗</span></a></div>
+</section>
+<section class="request" id="request"><div class="request-text"><h2>Покажите повреждение</h2><p>Сделайте общий снимок машины и крупный план повреждения.</p><p>Демо-режим. Данные и снимки остаются в браузере. Для проверки используйте вымышленный номер.</p></div>
+<form novalidate data-form>
+    <label class="drop"><input type="file" accept="image/*" multiple data-files>
+      <b>Добавить фото</b><span>До 6 снимков: общий вид и повреждения крупно</span></label>
+    <p class="err" data-err="files" hidden></p>
+    <ul class="thumbs" data-thumbs></ul>
+    <div class="row">
+      <label>Машина<input name="car" autocomplete="off" maxlength="80" placeholder="Например, Skoda Octavia, 2017"></label>
+      <label>Имя<input name="name" autocomplete="given-name" maxlength="60"></label>
+    </div>
+    <label>Телефон<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" required aria-describedby="err-phone"></label>
+    <p class="err" id="err-phone" data-err="phone" hidden></p>
+    <fieldset><legend>Как ответить</legend><label class="chip"><input type="radio" name="contact" value="Позвонить" checked><span>Позвонить</span></label><label class="chip"><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label><label class="chip"><input type="radio" name="contact" value="MAX"><span>MAX</span></label></fieldset>
+    <label>Комментарий<textarea name="comment" rows="3" maxlength="600"></textarea></label>
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="agree"><input type="checkbox" name="agree" aria-describedby="err-agree"><span>Даю <a href="privacy.html" target="_blank">согласие на обработку персональных данных</a></span></label>
+    <p class="err" id="err-agree" data-err="agree" hidden></p>
+    <button class="btn" type="submit">Посмотреть заявку</button>
+    <p class="err" data-err="send" role="alert" hidden></p>
+  </form>
+  <div class="done" data-done hidden tabindex="-1"></div>
+</section>
+<section id="services"><h2>Услуги</h2>
+<details><summary>Устранение вмятин</summary>По фото мастер оценит размер вмятины. При осмотре проверит, можно ли сохранить заводское покрытие.</details>
+<details><summary>Ремонт бамперов</summary>Пришлите фото трещины и креплений, чтобы мастер мог сравнить ремонт и замену.</details>
+<details><summary>Покраска деталей</summary>Подбор оттенка, подготовка поверхности, нанесение краски и лака.</details>
+<a href="#top">↑ Наверх</a><p>Ровный борт · Вымышленная мастерская · Изображения созданы для демонстрации</p></section>
+</main>
+<script>window.SITE={"demo":true,"endpoint":"","prices":{"bumper":{"scratch":7000,"dent":9000,"crack":8000},"hood":{"scratch":12000,"dent":10000,"rust":14000},"fender":{"scratch":9000,"dent":8000,"rust":11000},"door":{"scratch":10000,"dent":9000,"rust":12000},"sill":{"scratch":9000,"dent":12000,"rust":15000},"roof":{"scratch":14000,"dent":15000,"rust":16000},"trunk":{"scratch":11000,"dent":10000,"rust":13000},"glass":{"chip":1500,"replace":6000}},"name":"Ровный борт","phone":"+7 (000) 000-00-00","parts":{"bumper-f":["bumper","Передний бампер"],"hood":["hood","Капот"],"glass-f":["glass","Лобовое стекло"],"roof":["roof","Крыша"],"glass-r":["glass","Заднее стекло"],"trunk":["trunk","Крышка багажника"],"bumper-r":["bumper","Задний бампер"],"fender-f-l":["fender","Переднее крыло, слева"],"door-f-l":["door","Передняя дверь, слева"],"door-r-l":["door","Задняя дверь, слева"],"fender-r-l":["fender","Заднее крыло, слева"],"sill-l":["sill","Порог, слева"],"fender-f-r":["fender","Переднее крыло, справа"],"door-f-r":["door","Передняя дверь, справа"],"door-r-r":["door","Задняя дверь, справа"],"fender-r-r":["fender","Заднее крыло, справа"],"sill-r":["sill","Порог, справа"]}}</script>
+<script>
+for(const [id,[group,name]] of Object.entries(SITE.parts)){
+ if(!SITE.prices[group]) continue;
+ const b=document.createElement('button');
+ b.className='part'; b.dataset.part=id; b.textContent=name;
+ b.setAttribute('aria-pressed','false');
+ document.querySelector('#parts').append(b);
+}
+const range=document.querySelector('.reveal input');
+range.oninput=()=>range.parentElement.style.setProperty('--pos',range.value+'%');
+</script>
+<script src="app.js"></script><script defer src="three.min.js"></script><script defer src="model.js"></script>
+</body></html>
