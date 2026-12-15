@@ -1,0 +1,40 @@
+:root{--accent:#124aff;--on-accent:white;--tape:#124aff;--paper:white;--muted:#46526a}
+#estimate{min-height:100svh;padding:0 4vw 4vh;background-color:#f1f6ff;background-size:72px 72px}
+header{position:static;max-width:1450px;padding-block:3.2vh;color:var(--ink)}
+header a{text-decoration:none}
+.word{transform:none;font-weight:800;font-size:clamp(22px,2.1vw,38px);letter-spacing:-.06em;display:flex;align-items:center}
+.word:before{width:.32em;transform:skew(-24deg);height:.84em;margin-right:.85em;box-shadow:.44em 0 var(--blue),.88em 0 #91b6ff}
+header small{border-color:#b4c6e2;color:#435e81;border-radius:25px;padding:4px 11px}
+nav a:hover{color:var(--blue)}
+h1{font:700 clamp(38px,min(6vw,9vh),104px)/1.06 Arial,sans-serif;transform:none;margin:3vh auto 0;letter-spacing:-.065em}
+.instructions{font-size:clamp(15px,1.3vw,20px);margin:1.3vh auto 0}
+#stage{height:clamp(280px,49svh,720px);max-width:1500px}
+#stage:before{bottom:10%}
+.controls button{box-shadow:0 3px 12px #22468212}
+#estimate details{margin:1.8vh auto}
+summary{font-size:16px}
+.quote{margin:0 auto}
+#estimate .primary{gap:12px;padding:16px 30px;font-size:20px;box-shadow:0 8px 26px #134aff30}
+.request{background:#fff;color:var(--ink);border-block:1px solid #cedcf4}
+.request-text a{display:inline-block;margin-top:22px;color:var(--blue)}
+.request-text p,.drop span,.done>p{color:#46526a}
+.drop,.msg{background:#f1f6ff;border-radius:18px;border-color:#86a8fa}
+.drop b{color:var(--blue)}
+form input:not([type=radio]):not([type=checkbox]):not([type=file]),textarea{background:#f3f6fc;border:1px solid #d3def0;border-radius:12px}
+.btn,.chip span{border-radius:40px}
+.chip span{border:1px solid #cad6ef}
+.chip input:checked+span{background:var(--blue);color:white}
+.request .err{color:#9e1d22}
+#services{background:#f5f8ff}
+#services h2{margin-bottom:28px}
+#services details{border-color:#cfddf6}
+@media(max-width:720px){
+ #estimate{padding:0 16px 5vh;display:flex;flex-direction:column;justify-content:center}
+ header{width:100%;margin-bottom:auto;padding:24px 6px}
+ h1{font-size:clamp(33px,9vw,54px);margin-top:5vh}
+ #stage{height:min(78vw,42svh);margin:1vh -14px}
+ .quote{width:100%;margin-bottom:auto}
+ #estimate details{margin:22px auto}
+ .instructions{font-size:14px}
+}
+.word:before{margin-right:1.28em}
