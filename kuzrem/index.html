@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Демо сайта для «Кузрем» · Уфа</title>
+<meta property="og:title" content="Демо сайта для «Кузрем» · Уфа">
+<meta property="og:description" content="Оценка кузовного ремонта по фото. Посмотрите, как клиент выбирает детали и какую заявку получит мастер.">
+<meta property="og:image" content="https://denis34556.github.io/demo/rovny-black/after.webp">
+<meta property="og:url" content="https://denis34556.github.io/demo/kuzrem/">
+
+<link rel="stylesheet" href="../rovny-black/style.css"><link rel="stylesheet" href="../rovny-black/sport.css"><link rel="stylesheet" href="../rovny-black/theme.css?v=3">
+<style>.headline .location{font-size:clamp(15px,1.3vw,22px);margin:0 0 1.2em .5em;font-weight:600;letter-spacing:.01em}
+.sample-open,.close-example{pointer-events:auto;font:600 16px Arial;color:white;cursor:pointer;background:#151617a8;border:1px solid #fff6;padding:16px 21px;border-radius:40px;transition:background .22s,transform .25s;backdrop-filter:blur(16px)}
+.sample-open{margin-left:12px;vertical-align:middle}
+.headline .primary{vertical-align:middle}
+.sample-open:hover,.close-example:hover{background:#383838;transform:translateY(-2px)}
+dialog{background:#16171a;color:white;border:1px solid #ffffff25;border-radius:24px;padding:24px;width:min(440px,92vw);max-height:88dvh}
+dialog::backdrop{background:#000a;backdrop-filter:blur(7px)}
+dialog[open]{animation:enter .25s ease-out}
+dialog .close-example{float:right;padding:0;width:38px;height:38px;font-size:23px}
+dialog small{color:var(--accent)}
+dialog h3{margin:12px 0 18px;font-size:26px}
+dialog img{width:100%;height:160px;object-fit:cover;border-radius:14px}
+dialog p{margin:10px 0;font-size:16px}
+dialog .note{color:#bbb;font-size:14px}
+dialog a{display:block;color:var(--accent);margin-top:20px}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:1050px){.sample-open{display:block;margin:12px 0 0;padding:12px 18px}}
+@media(max-width:720px){
+.hero .headline{top:11%}
+.headline .location{margin-bottom:10px}
+.hero .headline h1{font-size:min(14vw,8svh);margin-bottom:16px}
+.hero .headline .primary,.sample-open{font-size:14px;padding:12px 14px;gap:6px}
+.sample-open{display:inline-block;margin:0 0 0 6px}
+.hero .headline .primary span{font-size:16px}
+}
+@media(max-width:365px){.hero .headline .primary,.sample-open{font-size:13px;padding:10px}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
+</style></head><body><main>
+<header class="bar">
+<a class="word" href="#top">КУЗРЕМ</a><small>ДЕМО</small>
+<nav id="links"><a href="#services">Услуги и цены</a><a href="#repair">Пример ремонта</a><a href="#guide">Как снять</a><a href="#faq">Вопросы</a><a class="mobile" href="#request">Оценить ремонт</a></nav>
+<a class="action" href="#request">Оценить ремонт <span>↗</span></a>
+<button id="menu" aria-controls="links" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+</header>
+<div class="hero" id="top">
+<div class="reveal" style="--pos:68%">
+<img src="../rovny-black/after.webp" alt="Крыло после ремонта"><img class="before" src="../rovny-black/before.webp" alt="Вмятина на заднем крыле">
+<div class="divider"><b>◀ ▶</b></div>
+<input type="range" min="0" max="100" value="68" aria-label="Сравнить до и после ремонта">
+<div class="legend"><span>До</span><span>После</span></div>
+</div>
+
+<div class="headline"><p class="location">Уфа · Кутузова, 67</p><h1>КУЗОВНОЙ<br>РЕМОНТ</h1>
+<a class="primary" href="#request">Оценить по фото <span>↗</span></a><button type="button" class="sample-open">Пример заявки</button></div>
+<a class="down" href="#services">↓ &nbsp; Смотреть услуги</a>
+</div>
+
+<section id="services" class="block">
+<div class="intro"><h2>Что нужно <em>исправить?</em></h2><p>Вариант раздела для «Кузрем». Услуги, цены и сроки приведены для примера.</p></div>
+<div class="gallery">
+<button class="service" data-id="0" aria-pressed="true">
+  <span class="photo"></span><span class="arrow">↗</span>
+  <strong>Покраска</strong><span>от 9 000 ₽ · 2–3 дня</span></button><button class="service" data-id="1" aria-pressed="false">
+  <span class="photo"></span><span class="arrow">↗</span>
+  <strong>Вмятины</strong><span>от 3 000 ₽ · от 2 часов</span></button><button class="service" data-id="5" aria-pressed="false">
+  <span class="photo"></span><span class="arrow">↗</span>
+  <strong>После ДТП</strong><span>по осмотру</span></button>
+</div>
+<div class="service-info" aria-live="polite"><div><h3 id="service-title">Покраска детали с подбором цвета</h3><p id="description">Подбираем оттенок по образцу, готовим поверхность, наносим базу и лак. После сушки проверяем переход цвета при разном освещении.</p></div><a href="#request" class="inline">Узнать стоимость <span>↗</span></a></div>
+<div class="more"><details><summary><span>Ремонт и пайка бампера</span><b>от 8 000 ₽</b></summary><p>Снимаем бампер, проверяем крепления и тип пластика. Восстанавливаем форму, соединяем края трещины и готовим место ремонта к покраске. Срок — 1–2 дня.</p></details><details><summary><span>Полировка кузова</span><b>от 10 000 ₽</b></summary><p>Осматриваем лак под лампой и измеряем его толщину. Подбираем пасту на тестовом участке и убираем мелкие следы моек. Срок — 1 день.</p></details><details><summary><span>Удаление ржавчины, ремонт порогов и арок</span><b>от 11 000 ₽</b></summary><p>Проверяем границы коррозии с обеих сторон. После удаления ржавчины восстанавливаем металл, наносим грунт и защитное покрытие. Срок — от 3 дней.</p></details></div>
+</section>
+<section id="repair" class="block">
+<div class="case">
+<div class="sample"><img loading="lazy" src="../rovny-black/before.webp" alt="Вмятина и потёртости на крыле"><img loading="lazy" src="../rovny-black/after.webp" alt="Восстановленное крыло">
+<div class="switch"><button aria-pressed="true">До</button><button aria-pressed="false">После</button></div></div>
+<div class="story"><small>ПРИМЕР РЕМОНТА</small><h2>Заднее <em>крыло</em></h2>
+<p>На изгибе над аркой видна вмятина. Светлые полосы могут быть следами чужой краски или глубокими царапинами.</p>
+<ol><li>Очищаем поверхность и проверяем глубину повреждения.</li><li>Возвращаем арке форму и проверяем отражение под лампой.</li><li>Если пострадала краска, подбираем оттенок и восстанавливаем покрытие.</li></ol>
+<a class="inline" href="#request">Оценить своё повреждение <span>↗</span></a></div></div>
+</section>
+<section id="guide" class="block">
+<h2>Как снять <em>повреждение</em></h2>
+<div class="tips">
+<article><div class="frame"><img src="../rovny-black/before.webp" loading="lazy" alt="Задняя часть машины"></div><h3>Общий вид</h3><p>Отойдите на пару шагов. Покажите, с какой стороны удар и какие детали рядом.</p></article>
+<article><div class="frame"><img src="../rovny-black/before.webp" loading="lazy" alt="Крупный план царапин"></div><h3>Крупный план</h3><p>Поместите повреждение целиком в кадр. Протрите грязь и отключите вспышку.</p></article>
+<article><div class="frame"><img src="../rovny-black/before.webp" loading="lazy" alt="Изгиб светового отражения на вмятине"></div><h3>Отражение</h3><p>Сместитесь в сторону, пока в лаке не отразится прямая линия. Изгиб покажет глубину вмятины.</p></article>
+</div></section>
+
+<script type="application/json" id="service-data">[["Покраска детали с подбором цвета","Подбираем оттенок по образцу, готовим поверхность, наносим базу и лак. После сушки проверяем переход цвета при разном освещении."],["Ремонт вмятин без покраски","Проверяем лак под направленным светом. Если покрытие цело, постепенно выравниваем металл, сохраняя заводскую краску."],["Ремонт и пайка бампера","Снимаем бампер, проверяем крепления и тип пластика. Восстанавливаем форму, соединяем края трещины и готовим место ремонта к покраске."],["Полировка кузова","Осматриваем лак под лампой и измеряем его толщину. Подбираем пасту на тестовом участке и убираем мелкие следы моек."],["Удаление ржавчины, ремонт порогов и арок","Проверяем границы коррозии с обеих сторон. После удаления ржавчины восстанавливаем металл, наносим грунт и защитное покрытие."],["Восстановление после ДТП","Проверяем зазоры, геометрию кузова и крепления. Составляем список деталей под ремонт и замену, согласуем смету и порядок работ."]]</script>
+<section class="request" id="request"><div class="request-text">
+<h2>Оценка по фото</h2>
+<p>Приложите общий вид автомобиля и крупный план повреждения.</p>
+<details open><summary>Какие детали повреждены?</summary>
+<div id="parts"><button type="button" class="part" data-part="bumper-f" aria-pressed="false">Передний бампер</button>
+<button type="button" class="part" data-part="hood" aria-pressed="false">Капот</button>
+<button type="button" class="part" data-part="glass-f" aria-pressed="false">Лобовое стекло</button>
+<button type="button" class="part" data-part="roof" aria-pressed="false">Крыша</button>
+<button type="button" class="part" data-part="glass-r" aria-pressed="false">Заднее стекло</button>
+<button type="button" class="part" data-part="trunk" aria-pressed="false">Крышка багажника</button>
+<button type="button" class="part" data-part="bumper-r" aria-pressed="false">Задний бампер</button>
+<button type="button" class="part" data-part="fender-f-l" aria-pressed="false">Переднее крыло, слева</button>
+<button type="button" class="part" data-part="door-f-l" aria-pressed="false">Передняя дверь, слева</button>
+<button type="button" class="part" data-part="door-r-l" aria-pressed="false">Задняя дверь, слева</button>
+<button type="button" class="part" data-part="fender-r-l" aria-pressed="false">Заднее крыло, слева</button>
+<button type="button" class="part" data-part="sill-l" aria-pressed="false">Порог, слева</button>
+<button type="button" class="part" data-part="fender-f-r" aria-pressed="false">Переднее крыло, справа</button>
+<button type="button" class="part" data-part="door-f-r" aria-pressed="false">Передняя дверь, справа</button>
+<button type="button" class="part" data-part="door-r-r" aria-pressed="false">Задняя дверь, справа</button>
+<button type="button" class="part" data-part="fender-r-r" aria-pressed="false">Заднее крыло, справа</button>
+<button type="button" class="part" data-part="sill-r" aria-pressed="false">Порог, справа</button></div></details>
+<span hidden data-hint></span><p data-empty>Можно сразу приложить фотографии.</p><ul class="picked" data-picked></ul>
+  <div class="total" data-total hidden>Ориентир <b data-sum></b></div>
+  <p data-total-note hidden>Цены для примера. Точная стоимость зависит от осмотра.</p>
+<p>Демо-режим. Снимки и данные остаются в браузере. Для проверки используйте вымышленный номер.</p></div><form novalidate data-form>
+    <label class="drop"><input type="file" accept="image/*" multiple data-files>
+      <b>Добавить фото</b><span>До 6 снимков: общий вид и повреждения крупно</span></label>
+    <p class="err" data-err="files" hidden></p>
+    <ul class="thumbs" data-thumbs></ul>
+    <div class="row">
+      <label>Машина<input name="car" autocomplete="off" maxlength="80" placeholder="Например, Skoda Octavia, 2017"></label>
+      <label>Имя<input name="name" autocomplete="given-name" maxlength="60"></label>
+    </div>
+    <label>Телефон<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" required aria-describedby="err-phone"></label>
+    <p class="err" id="err-phone" data-err="phone" hidden></p>
+    <fieldset><legend>Как ответить</legend><label class="chip"><input type="radio" name="contact" value="Позвонить" checked><span>Позвонить</span></label><label class="chip"><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label><label class="chip"><input type="radio" name="contact" value="MAX"><span>MAX</span></label></fieldset>
+    <label>Комментарий<textarea name="comment" rows="3" maxlength="600"></textarea></label>
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="agree"><input type="checkbox" name="agree" aria-describedby="err-agree"><span>Использую тестовые данные для просмотра заявки</span></label>
+    <p class="err" id="err-agree" data-err="agree" hidden></p>
+    <button class="btn" type="submit">Посмотреть заявку</button>
+    <p class="err" data-err="send" role="alert" hidden></p>
+  </form>
+  <div class="done" data-done hidden tabindex="-1"></div>
+</section>
+<section id="faq" class="block">
+<h2>Частые <em>вопросы</em></h2>
+<details><summary>Можно ли назвать точную цену по фото?</summary><p>По снимкам видны внешние повреждения. Для проверки креплений, зазоров и скрытых дефектов понадобится осмотр.</p></details>
+<details><summary>Когда можно обойтись без покраски?</summary><p>Если лак и краска целы, а металл сохранил эластичность, мастер может выправить вмятину без покраски. Важны форма залома и доступ к детали.</p></details>
+<details><summary>Что делать, если повреждено несколько деталей?</summary><p>Отметьте каждую в форме и выберите тип повреждения. К общему снимку добавьте крупный план каждого участка. Форма принимает до шести фото по 15 МБ.</p></details>
+<details><summary>Куда уйдут фотографии?</summary><p>В этом демо снимки остаются на устройстве. После заполнения формы вы увидите пример сообщения для мастера.</p></details>
+</section>
+<footer><a class="word" href="#top">КУЗРЕМ</a><span>Демо сайта для «Кузрем» · Уфа · Иллюстрации созданы с помощью ИИ</span><a href="#top">Наверх ↑</a></footer>
+</main><script>window.SITE={"demo":true,"endpoint":"","prices":{"bumper":{"scratch":7000,"dent":9000,"crack":8000},"hood":{"scratch":12000,"dent":10000,"rust":14000},"fender":{"scratch":9000,"dent":8000,"rust":11000},"door":{"scratch":10000,"dent":9000,"rust":12000},"sill":{"scratch":9000,"dent":12000,"rust":15000},"roof":{"scratch":14000,"dent":15000,"rust":16000},"trunk":{"scratch":11000,"dent":10000,"rust":13000},"glass":{"chip":1500,"replace":6000}},"name":"Ровный борт","phone":"+7 (000) 000-00-00","parts":{"bumper-f":["bumper","Передний бампер"],"hood":["hood","Капот"],"glass-f":["glass","Лобовое стекло"],"roof":["roof","Крыша"],"glass-r":["glass","Заднее стекло"],"trunk":["trunk","Крышка багажника"],"bumper-r":["bumper","Задний бампер"],"fender-f-l":["fender","Переднее крыло, слева"],"door-f-l":["door","Передняя дверь, слева"],"door-r-l":["door","Задняя дверь, слева"],"fender-r-l":["fender","Заднее крыло, слева"],"sill-l":["sill","Порог, слева"],"fender-f-r":["fender","Переднее крыло, справа"],"door-f-r":["door","Передняя дверь, справа"],"door-r-r":["door","Задняя дверь, справа"],"fender-r-r":["fender","Заднее крыло, справа"],"sill-r":["sill","Порог, справа"]}}</script>
+<script src="../rovny-black/app.js"></script>
+<script defer src="../rovny-black/motion.js"></script><script>
+const range=document.querySelector('.reveal input');
+range.oninput=()=>range.parentElement.style.setProperty('--pos',range.value+'%');
+</script>
+<dialog aria-labelledby="sample-title">
+<button type="button" class="close-example" aria-label="Закрыть">×</button>
+<small>ПРИМЕР ДЛЯ «Кузрем»</small>
+<h3 id="sample-title">Заявка на ремонт</h3>
+<img src="../rovny-black/before.webp" alt="Вмятина на заднем крыле">
+<p><b>Mercedes-Benz C-класса</b><br>Заднее крыло справа · Вмятина и царапины</p>
+<p>«Задел столб на парковке. Можно ли выправить крыло без замены?»</p>
+<p>Алексей · +7 (•••) •••-••-••<br>Просит перезвонить после 16:00</p>
+<p class="note">Так мастер сможет получать заявки после подключения сайта. Данные вымышлены.</p>
+<a href="#request">Попробовать заполнить форму →</a>
+</dialog>
+<script>
+const example=document.querySelector('dialog');
+document.querySelector('.sample-open').onclick=()=>example.showModal();
+example.querySelector('button').onclick=()=>example.close();
+example.querySelector('a').onclick=()=>example.close();
+example.addEventListener('click',event=>{
+ if(event.target!==example)return;
+ const rect=example.getBoundingClientRect();
+ if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)example.close();
+});
+</script>
+</body></html>
